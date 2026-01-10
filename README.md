@@ -8,15 +8,12 @@
 - Exploring intersections of **data, software, and UX**
 
 ## Featured Projects
-*(Actively building)*
-
-### Campus Parking Optimization
+### Campus Parking Optimization *Actively Building*
 **Tech:** Python, data analysis, simulation  
 - Modeling parking demand and congestion patterns  
 - Exploring optimization strategies for commuter efficiency  
 
-### Coursework-Based Projects
-**UNH Innovation Scholars** OutFind
+### UNH Innovation Scholars: *OutFind*
 - Easily organize your closet, generate unique outfits, share ideas, and ultimately eliminate outfit stress
 - [ISE Submission](https://media-gallery.unh.edu/media_submission/1859/)
 
