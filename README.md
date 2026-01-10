@@ -17,6 +17,11 @@
 - Easily organize your closet, generate unique outfits, share ideas, and ultimately eliminate outfit stress
 - [ISE Submission](https://media-gallery.unh.edu/media_submission/1859/)
 
+### One by One Organizing — Client Website
+- Front and Backend Development
+- Created brand layout, SEO-focused structure, and content optimization
+- Client collaboration and iteration
+- [Check it out](#)
 
 ## Let’s Connect
 - [LinkedIn](https://www.linkedin.com/in/sophia-harvey-3926aa366/)
