@@ -1,5 +1,5 @@
 ### Hi, I’m Sophia 👋  
-🎓 Data Science / Analytics student at the University of New Hampshire  
+🎓 Data Science student at the University of New Hampshire  
 📊 Interested in data-driven systems, optimization problems, and human-centered tech  
 
 ## What I’m Working On
