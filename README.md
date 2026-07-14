@@ -8,11 +8,6 @@
 - Exploring intersections of **data, software, and UX**
 
 ## Featured Projects
-### Campus Parking Optimization *Actively Building*
-**Tech:** Python, data analysis, simulation  
-- Modeling parking demand and congestion patterns  
-- Exploring optimization strategies for commuter efficiency  
-
 ### UNH Innovation Scholars: *OutFind*
 - Easily organize your closet, generate unique outfits, share ideas, and ultimately eliminate outfit stress
 - [More](https://github.com/Sophia-Harvey/OutFind)
