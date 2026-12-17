@@ -3,10 +3,10 @@
 📊 Interested in data-driven systems, optimization problems, and human-centered tech  
 
 ## Currently, I'm:
-Expanding my experience in machine learning, statistical analysis, and software engineering
-Developing projects involving real-world datasets and predictive modeling
-Exploring the intersection of data, software systems, and user experience
-Preparing for a Systems Internship at Fidelity Investments (Summer 2027)
+Expanding my experience in machine learning, statistical analysis, and software engineering  
+Developing projects involving real-world datasets and predictive modeling   
+Exploring the intersection of data, software systems, and user experience   
+Preparing for a Systems Internship at Fidelity Investments (Summer 2027)   
 
 ## Featured Projects
 ### ⚡ UNH Electric Vehicle Charging Analysis
